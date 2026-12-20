@@ -28,7 +28,7 @@ for bugs, ideas, Lua mods and beta results, with labels by area and maturity. Th
 
 **Not yet confirmed in game** (rows that work in theory and need testers): top speed with engine power, the reworked riot
 and Civil war, Prop sweep, the garage experiment, Freeze mission timers, Freeze world AI, the character replacer and
-Survives heavy explosions (the first version had no effect; reworked). Overall 42 rows are Lab rows and 50 rows record an
+Survives heavy explosions (the first version had no effect; reworked). Overall 42 rows are Lab rows and 58 rows record an
 in-game confirmation; [docs/FEATURES.md](https://github.com/BattleOnTheRock/VINCO/blob/main/docs/FEATURES.md) shows the state of each row. Reports with the log lines are very welcome.
 
 ---
